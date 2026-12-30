@@ -32,13 +32,18 @@ src/
 ├── DioJavaIA/                      # Exercícios DIO / IA
 │   └── exercicios.java                 # Múltiplos exercícios (salário, idade, área, câmbio)
 │
-└── Exercicios/                     # Exercícios práticos autorais
-        ├── sistemaVigilante.java           # Cálculo salarial de vigilante
-        ├── SimuladorVendaNoteBook.java     # Simulador de venda de notebooks
-        ├── GerenciamentoRiscoTrader.java   # Gerenciamento de risco para traders
-        ├── EstruturasSequencial04.java     # Calculadora de salário por hora
-        ├── calculadoraDescHardware.java    # Desconto em compra de hardware
-        └── CalculadoraBonusEscala.java     # Bônus por plantões e faltas
+├── Exercicios/                     # Exercícios práticos autorais
+│       ├── sistemaVigilante.java           # Cálculo salarial de vigilante
+│       ├── SimuladorVendaNoteBook.java     # Simulador de venda de notebooks
+│       ├── GerenciamentoRiscoTrader.java   # Gerenciamento de risco para traders
+│       ├── EstruturasSequencial04.java     # Calculadora de salário por hora
+│       ├── calculadoraDescHardware.java    # Desconto em compra de hardware
+│       └── CalculadoraBonusEscala.java     # Bônus por plantões e faltas
+│
+└── RoadMap/                        # Página web com o roteiro de estudos (HTML/CSS/JS)
+
+projects/
+└── Gbotelho/                       # Arquivos de projeto (ex.: calculadora)
 ```
 
 ## Como executar
